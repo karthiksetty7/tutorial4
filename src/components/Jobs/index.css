@@ -1,0 +1,195 @@
+.job-container {
+  background-color: #000000;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.profile-job-container {
+  margin-top: 20px;
+  display: flex;
+  height: 70vh;
+}
+
+.profile-container {
+  width: 25vw;
+  padding-left: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.profile-img-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  height: 25vh;
+  width: 15vw;
+  border-bottom-left-radius: 19px;
+  border-bottom-right-radius: 19px;
+  border-top-right-radius: 19px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 40px;
+  padding-left: 20px;
+  font-family: 'Roboto';
+}
+
+.profile-images {
+  height: 5vh;
+}
+
+.profile-name {
+  margin-top: 15px;
+  color: #4f46e5;
+  font-size: 15px;
+}
+
+.profile-bio {
+  color: #2c364c;
+  font-size: 12px;
+  width: 200px;
+}
+
+.line-break {
+  color: #ffffff;
+  width: 15vw;
+  margin-top: 20px;
+}
+
+.employement-type-container {
+  margin-top: 20px;
+}
+
+.emp-checkbox-container {
+  margin-top: 10px;
+}
+
+.emp-type-title {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.emp-type-label {
+  font-size: 15px;
+  color: #ffffff;
+  margin-left: 5px;
+}
+
+.input-search-style {
+  width: 300px;
+  background-color: #272727;
+  height: 25px;
+  border-width: 0px;
+  padding-left: 10px;
+  color: #ffffff;
+}
+
+.input-search-style:focus {
+  outline: none;
+}
+
+.search-icon-btn {
+  background-color: #272727;
+  border-width: 0px;
+  height: 25px;
+  color: #ffffff;
+}
+
+.display-joblist-container {
+  margin-top: 30px;
+  height: 70vh;
+  width: 80vw;
+}
+
+.job-card-container {
+  background-color: #272727;
+  height: 35vh;
+  width: 70vw;
+  border-radius: 10px;
+  padding-left: 15px;
+  padding-top: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.job-portal-container {
+  margin-left: 50px;
+}
+
+.company-image {
+  height: 7vh;
+}
+
+.company-container {
+  display: flex;
+}
+
+.company-details-container {
+  margin-left: 10px;
+  margin-top: -20px;
+}
+.company-name {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.company-rating {
+  color: #ffffff;
+  font-size: 12px;
+  margin-left: 10px;
+}
+.star-rating {
+  display: flex;
+}
+
+.star-rating-2 {
+  display: flex;
+  margin-left: 5px;
+  margin-right: 20px;
+}
+
+.star-rating-3 {
+  display: flex;
+  justify-content: space-between;
+  width: 65vw;
+  margin-top: 10px;
+}
+.star-style {
+  margin-top: 10px;
+  background-color: #fbbf24;
+}
+
+.package-detalis {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.line-break-2 {
+  color: #ffffff;
+  width: 66vw;
+  margin-right: 130px;
+}
+
+.description-title {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.description-para {
+  color: #ffffff;
+  font-size: 15px;
+  width: 800px;
+}
+
+.description-container {
+  margin-top: 20px;
+}
+
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+}

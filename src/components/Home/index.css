@@ -1,0 +1,76 @@
+.home-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  height: 100vh;
+  background-size: cover;
+}
+
+.home-navbar-container {
+  background-color: #272727;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.home-website-logo {
+  height: 4vh;
+}
+
+.list-container {
+  list-style-type: none;
+  display: flex;
+}
+
+.home,
+.jobs {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 30px;
+}
+
+.logout {
+  height: 30px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  text-align: center;
+  width: 100px;
+  border-width: 0px;
+  border-radius: 5px;
+  margin-top: 3px;
+}
+
+.text-container {
+  padding-top: 150px;
+  padding-left: 50px;
+}
+
+.main-job-title {
+  color: #ffffff;
+  font-size: 60px;
+  width: 500px;
+}
+
+.main-job-description {
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.5;
+  width: 450px;
+}
+
+.find-jobs-btn {
+  height: 40px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  text-align: center;
+  width: 100px;
+  border-width: 0px;
+  border-radius: 5px;
+  margin-top: 23px;
+}
+
+.link-component-styling {
+  text-decoration: none;
+}
